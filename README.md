@@ -158,6 +158,9 @@ Gunakan akun administrator yang sudah tersedia dan dikonfigurasi di database.
 - Direktori `public/` merupakan direktori utama website (Document Root).
 - Konfigurasi database disimpan secara terpisah dari file yang dapat diakses publik.
 - Direktori `storage/uploads/` digunakan untuk menyimpan media yang diunggah melalui website.
+- Website di rancang untuk penggunaan perangkat seperti hp, laptop, tablet untuk menampilkan page depan 
+- Dashboard Admin di buat hanya untuk pemilik website yang ingin menambah kan project dll 
+- Profil Portofolio hanya di tampilkan untung pengunjung website dan admin bisa melihat statistik pengunjung setiap saat, dan pengunjung bisa meninggalkan message untuk admin
 
 ## Features
 - Public Portfolio
