@@ -1,6 +1,6 @@
 # Black Spider Lily Portfolio
 
-Personal portfolio website dengan tema Black Spider Lily.
+Personal portfolio website dengan tema Black Spider Lily, kenapa black spider lily karena itu bunga kesukaan saya. Disini saya membuat profil portofolio bisa untuk menyimpan project dan artikel serta hal-hal lainnya. Bisa di tampilkan melalui hp dan laptop.
 
 ## Technology
 - Debian 12
@@ -9,7 +9,49 @@ Personal portfolio website dengan tema Black Spider Lily.
 - MariaDB
 - HTML
 - CSS
-- JavaScript
+- JavaScrip
+
+  black-spider-lily-portfolio/
+│
+├── app/
+│   ├── controllers/
+│   ├── helpers/
+│   │   └── activity-log.php
+│   └── models/
+│
+├── config/
+│   └── database.example.php
+│
+├── database/
+│   └── schema.sql
+│
+├── public/
+│   ├── admin/
+│   │   ├── index.php
+│   │   ├── login.php
+│   │   ├── dashboard.php
+│   │   ├── projects.php
+│   │   ├── articles.php
+│   │   ├── timeline.php
+│   │   ├── media.php
+│   │   ├── messages.php
+│   │   └── statistics.php
+│   │
+│   ├── assets/
+│   │   ├── css/
+│   │   │   ├── style.css
+│   │   │   └── admin.css
+│   │   └── images/
+│   │
+│   └── index.php
+│
+├── storage/
+│   └── uploads/
+│
+├── .gitignore
+└── README.md
+
+##Tangkapan Layar
 
 ## Features
 - Public Portfolio
