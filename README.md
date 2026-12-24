@@ -179,4 +179,8 @@ Gunakan akun administrator yang sudah tersedia dan dikonfigurasi di database.
 4. Sesuaikan konfigurasi database.
 5. Atur Apache DocumentRoot ke folder public.
 
+## Pembuat
+
+Zahra Shanika Twin, Siswi Magang Edusoft 2026 
+
 
