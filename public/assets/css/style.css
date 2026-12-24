@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+    --background: #080808;
+    --surface: #121212;
+    --red: #a3162b;
+    --red-light: #d52b45;
+    --text: #f2eeee;
+    --muted: #aaa0a0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    line-height: 1.7;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    border-bottom: 1px solid #292020;
+    background: #080808;
+}
+
+.logo {
+    color: var(--red-light);
+    font-family: 'Cinzel', serif;
+    letter-spacing: 2px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a, .content a {
+    color: var(--muted);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover, .content a:hover {
+    color: var(--red-light);
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 12%;
+    background:
+        radial-gradient(ellipse at 85% 50%, #4b101a44, transparent 45%),
+        var(--background);
+}
+
+.subtitle {
+    color: var(--red-light);
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    max-width: 850px;
+    margin: 20px 0;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(36px, 6vw, 70px);
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: var(--red-light);
+}
+
+.hero p:not(.subtitle) {
+    max-width: 600px;
+    color: var(--muted);
+}
+
+.button {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 30px;
+    padding: 12px 25px;
+    background: var(--red);
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: var(--red-light);
+    transform: translateY(-3px);
+}
+
+.content {
+    padding: 90px 12%;
+    border-top: 1px solid #292020;
+}
+
+.content h2 {
+    margin: 12px 0 20px;
+    font-family: 'Cinzel', serif;
+    font-size: 32px;
+}
+
+.content p:not(.subtitle) {
+    max-width: 700px;
+    color: var(--muted);
+}
+
+.content a {
+    display: inline-block;
+    margin: 15px 20px 0 0;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: var(--muted);
+    border-top: 1px solid #292020;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 70vh;
+        padding: 70px 8%;
+    }
+
+    .content {
+        padding: 65px 8%;
+    }
+}
