@@ -53,7 +53,7 @@ Personal portfolio website dengan tema Black Spider Lily, kenapa black spider li
 
 ##Tangkapan Layar
 ![Page Depan](./page%20depan.png)
-![Page Login](./page%20loginadmin.png)
+![Page Login](./page%20login%20admin.png)
 
 ## Features
 - Public Portfolio
